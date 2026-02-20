@@ -1,0 +1,81 @@
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Calculator Card */
+.calculator {
+    width: 360px;
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Display */
+.display {
+    height: 60px;
+    font-size: 24px;
+    text-align: right;
+    background: #000;
+    color: #00ffcc;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 10px;
+    box-shadow: inset 0 0 10px rgba(0,255,200,0.6);
+}
+
+/* History */
+.history {
+    color: #ddd;
+    font-size: 14px;
+    height: 20px;
+    margin-bottom: 5px;
+}
+
+/* Table Layout */
+.calculator-table {
+    width: 100%;
+    border-spacing: 10px;
+}
+
+.calculator-table td {
+    width: 33%;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    height: 55px;
+    font-size: 18px;
+    border-radius: 12px !important;
+    transition: all 0.2s ease-in-out;
+    border: none !important;
+}
+
+/* Hover Effect */
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Click Effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* Equal Button Special */
+.equal-btn {
+    font-weight: bold;
+    background: linear-gradient(135deg, #1cc88a, #13855c);
+}
+
+.equal-btn:hover {
+    background: linear-gradient(135deg, #17a673, #0f6848);
+}
